@@ -1,0 +1,162 @@
+/* --- Paleta de colores (referencia visual para mí) ---
+* #F3E5F5 (Lavanda muy claro)
+* #E1BEE7 (Lavanda claro)
+* #CE93D8 (Lavanda medio)
+* #9C27B0 (Púrpura vibrante)
+* #7B1FA2 (Púrpura oscuro)
+* #4A148C (Morado profundo)
+*/
+
+/* Estilo general del fondo de la aplicación (aplicado por HelloApplication.java) */
+.root {
+    -fx-background-color: #2a004f; /* Fondo morado oscuro, como el ejemplo */
+}
+
+/* --- ESTILOS GENERALES (Títulos, Etiquetas, etc.) --- */
+
+.label {
+    -fx-text-fill: #E1BEE7; /* Texto lavanda claro */
+    -fx-font-size: 16px; /* Tamaño base para etiquetas de formulario */
+}
+
+.titulo {
+    -fx-font-size: 36px; /* Título principal */
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff; /* Texto blanco */
+}
+
+.subtitulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #CE93D8; /* Lavanda medio */
+}
+
+/* --- ESTILOS PARA CAMPOS DE FORMULARIO (TextField, PasswordField) --- */
+
+.text-field, .password-field {
+    -fx-background-color: #4A148C; /* Fondo morado profundo para los campos */
+    -fx-text-fill: #F3E5F5; /* Texto lavanda muy claro para que se lea bien */
+    -fx-prompt-text-fill: #CE93D8; /* Texto de ejemplo (placeholder) */
+    -fx-border-color: #9C27B0; /* Borde púrpura vibrante */
+    -fx-border-radius: 5;
+    -fx-font-size: 16px;
+    -fx-pref-height: 35px; /* Altura uniforme para campos */
+}
+
+/* Estilo para las Áreas de Texto (grandes, como descripciones de atención) */
+.text-area {
+    -fx-background-color: #4A148C;
+    -fx-text-fill: #F3E5F5;
+    -fx-prompt-text-fill: #CE93D8;
+    -fx-border-color: #9C27B0;
+    -fx-border-radius: 5;
+    -fx-font-size: 16px;
+}
+
+.text-area .content { /* Fondo del contenido dentro del textarea */
+    -fx-background-color: #4A148C;
+}
+
+/* Estilo para las Listas Desplegables (ComboBox) */
+.combo-box {
+    -fx-background-color: #4A148C;
+    -fx-border-color: #9C27B0;
+    -fx-border-radius: 5;
+    -fx-font-size: 16px;
+    -fx-pref-height: 35px; /* Altura uniforme para combo boxes */
+}
+
+.combo-box .list-cell { /* Estilo de las opciones del combobox */
+    -fx-background-color: #4A148C;
+    -fx-text-fill: #F3E5F5;
+    -fx-font-size: 16px;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: #7B1FA2; /* Púrpura oscuro al pasar el mouse */
+}
+
+/* --- ESTILOS PARA BOTONES DE ACCIÓN GENERALES --- */
+
+.button {
+    -fx-background-color: #9C27B0; /* Púrpura vibrante */
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-pref-height: 40px; /* Altura uniforme para botones */
+    -fx-padding: 0 20px 0 20px; /* Padding horizontal para que el texto respire */
+}
+
+.button:hover {
+    -fx-background-color: #7B1FA2; /* Púrpura más oscuro al pasar el mouse */
+}
+
+/* ESTILO ESPECÍFICO: Botones de navegación del Menú Principal */
+.menu-button {
+    -fx-background-color: #9C27B0;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-pref-width: 380px; /* Ancho fijo para uniformidad y más espacio al texto */
+    -fx-pref-height: 50px; /* Altura fija para que sean prominentes */
+}
+
+.menu-button:hover {
+    -fx-background-color: #7B1FA2;
+}
+
+/* Estilo para el mensaje de error/éxito */
+.mensaje-label {
+    -fx-text-fill: #ff80ab; /* Tono rosado/rojo para errores */
+    -fx-font-weight: bold;
+    -fx-font-size: 18px;
+}
+
+/* --- ESTILOS PARA TABLAS (TableView) --- */
+
+.table-view {
+    -fx-background-color: #E1BEE7; /* Fondo lavanda claro para la tabla */
+    -fx-border-color: #CE93D8; /* Borde lavanda medio */
+    -fx-border-width: 1;
+    -fx-font-size: 14px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #9C27B0; /* Fondo púrpura vibrante para encabezados */
+}
+
+.table-view .column-header .label { /* Texto del encabezado de columna */
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #4A148C; /* Texto morado profundo para celdas */
+    -fx-alignment: CENTER-LEFT; /* Alineación del texto en las celdas */
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #CE93D8; /* Lavanda medio para fila seleccionada */
+}
+
+/* Estilo para la barra de desplazamiento (Scrollbar) */
+.scroll-bar:vertical .increment-button ,
+.scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #7B1FA2; /* Púrpura oscuro para el "pulgar" del scroll */
+    -fx-background-insets: 2, 0, 0;
+    -fx-background-radius: 2em;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #E1BEE7; /* Lavanda claro para la pista del scroll */
+    -fx-background-insets: 0;
+    -fx-background-radius: 2em;
+}

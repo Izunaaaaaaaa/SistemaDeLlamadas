@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?> <BorderPane xmlns="http://javafx.com/javafx/17"
+                                                xmlns:fx="http://javafx.com/fxml/1"
+                                                fx:controller="com.example.sistemadellamadas.AdminClientesController">
+
+    <top>
+        <VBox alignment="TOP_LEFT" spacing="10">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+            </padding>
+            <Button fx:id="backButton" onAction="#onBackButtonClick" text="&lt; Volver al Menú" />
+            <Label styleClass="titulo" text="Administrar Clientes"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox alignment="TOP_CENTER" spacing="25.0">
+            <padding>
+                <Insets bottom="20.0" left="50.0" right="50.0" top="20.0"/>
+            </padding>
+
+            <Label styleClass="subtitulo" text="Registrar / Modificar Cliente"/>
+            <GridPane hgap="15" vgap="15" alignment="CENTER">
+                <columnConstraints>
+                    <javafx.scene.layout.ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="150.0"/>
+                    <javafx.scene.layout.ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="300.0"/>
+                </columnConstraints>
+
+                <Label text="Nombre Completo:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <TextField fx:id="nombreField" promptText="Nombre y Apellido" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+                <Label text="Teléfono:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <TextField fx:id="telefonoField" promptText="Teléfono de contacto" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+                <Label text="Dirección:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                <TextField fx:id="direccionField" promptText="Dirección física" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+                <Label text="Email:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                <TextField fx:id="emailField" promptText="Correo electrónico" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+
+                <Label text="DUI (Único):" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+                <TextField fx:id="duiField" promptText="DUI del cliente" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+
+                <Button fx:id="guardarButton" onAction="#onGuardarClick" text="Guardar Cliente"
+                        GridPane.columnIndex="1" GridPane.rowIndex="5"
+                        GridPane.halignment="RIGHT" styleClass="big-button"/>
+            </GridPane>
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label styleClass="subtitulo" text="Clientes Registrados:"/>
+                <TextField fx:id="searchField" promptText="Buscar por Nombre, Teléfono o DUI..." HBox.hgrow="ALWAYS"/>
+            </HBox>
+
+            <TableView fx:id="clientesTable" prefHeight="300.0" prefWidth="200.0">
+                <columns>
+                    <TableColumn fx:id="idColumn" prefWidth="50.0" text="ID"/>
+                    <TableColumn fx:id="nombreColumn" prefWidth="180.0" text="Nombre"/>
+                    <TableColumn fx:id="telefonoColumn" prefWidth="120.0" text="Teléfono"/>
+                    <TableColumn fx:id="direccionColumn" prefWidth="150.0" text="Dirección"/>
+                    <TableColumn fx:id="emailColumn" prefWidth="150.0" text="Email"/>
+                    <TableColumn fx:id="duiColumn" prefWidth="100.0" text="DUI"/>
+                </columns>
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+            </TableView>
+
+        </VBox>
+    </center>
+</BorderPane>
